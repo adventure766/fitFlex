@@ -1,0 +1,100 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "name": "Test User",
+      "email": "test@fitflex.com",
+      "password": "test123"
+    },
+    {
+      "id": "3afd",
+      "name": "Test User",
+      "email": "test@gmail.com",
+      "password": "test123"
+    },
+    {
+      "id": "3c7d",
+      "name": "khalid_abdirahan",
+      "email": "megakhalid32@gmail.com",
+      "password": "123456"
+    },
+    {
+      "id": "9f9c",
+      "name": "azeez",
+      "email": "azeez123@gmail.com",
+      "password": "1234567"
+    },
+    {
+      "id": "6d78",
+      "name": "john",
+      "email": "john@example.com",
+      "password": "john123"
+    },
+    {
+      "id": "3530",
+      "name": "nimco",
+      "email": "nimco@gmail.com",
+      "password": "nimco123"
+    },
+    {
+      "id": "45e5",
+      "name": "yow",
+      "email": "yow12@gmail.com",
+      "password": "yow123"
+    },
+    {
+      "id": "f0a6",
+      "name": "wafula",
+      "email": "wafula@gmail.com",
+      "password": "wafula123"
+    },
+    {
+      "id": "8a48",
+      "name": "mahamed",
+      "email": "mahamed@gmail.com",
+      "password": "mahamed123"
+    },
+    {
+      "id": "101f",
+      "name": "land",
+      "email": "land@gmail.com",
+      "password": "12345678"
+    },
+    {
+      "id": "f3f0",
+      "name": "man",
+      "email": "man@gmail.com",
+      "password": "man123"
+    },
+    {
+      "id": "f9ae",
+      "name": "khan",
+      "email": "khan@gmail.com",
+      "password": "khan123"
+    },
+    {
+      "id": "f38a",
+      "name": "lea",
+      "email": "lea@gmai.com",
+      "password": "lea123"
+    },
+    {
+      "id": "40ef",
+      "name": "jackson",
+      "email": "jack@gmail.com",
+      "password": "jack123"
+    },
+    {
+      "id": "4de7",
+      "name": "Drey",
+      "email": "d.azeez@alustudent.com",
+      "password": "12345678"
+    },
+    {
+      "id": "db28",
+      "name": "Teniola",
+      "email": "a.ajani@alustudent.com",
+      "password": "XXXXXXXX"
+    }
+  ]
+}

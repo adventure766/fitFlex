@@ -1,0 +1,42 @@
+{
+  "name": "week-6-7-summative-1-ikigai",
+  "version": "1.0.0",
+  "description": "[![Review Assignment Due Date](https://classroom.github.com/assets/deadline-readme-button-22041afd0340ce965d47ae6ef1cefeee28c7c493a6346c4f15d667ab976d596c.svg)](https://classroom.github.com/a/BQz557eH) [![Open in Codespaces](https://classroom.github.com/assets/launch-codespace-2972f46106e565e64193e422d61a12cf1da4916b45550586e14ef0a7c637dd04.svg)](https://classroom.github.com/open-in-codespaces?assignment_repo_id=18116598) ## Design Your Dream App: The Sequel - From Figma to Reality! (Pair Project)",
+  "main": "index.js",
+  "scripts": {
+    "start-api": "json-server --watch db.json --port 3001",
+    "compile:sass": "sass css/style.scss css/style.css --watch"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "json-server": "^1.0.0-beta.3",
+    "sass": "^1.85.0"
+  },
+  "dependencies": {
+    "braces": "^3.0.3",
+    "chokidar": "^4.0.3",
+    "detect-libc": "^1.0.3",
+    "fill-range": "^7.1.1",
+    "immutable": "^5.0.3",
+    "is-extglob": "^2.1.1",
+    "is-glob": "^4.0.3",
+    "is-number": "^7.0.0",
+    "micromatch": "^4.0.8",
+    "node-addon-api": "^7.1.1",
+    "picomatch": "^2.3.1",
+    "readdirp": "^4.1.2",
+    "source-map-js": "^1.2.1",
+    "to-regex-range": "^5.0.1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ALU-BSE/week-6-7-summative-1-ikigai.git"
+  },
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/ALU-BSE/week-6-7-summative-1-ikigai/issues"
+  },
+  "homepage": "https://github.com/ALU-BSE/week-6-7-summative-1-ikigai#readme"
+}

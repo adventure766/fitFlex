@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>FitFlex - Login</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css" />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <header class="header">
+      <a href="index.html" id="logo">
+        <img src="images/logo.png" alt="FitFlex Logo" />
+        <p>fit<span>flex</span></p>
+      </a>
+      <nav class="navbar">
+        <a href="index.html" id="logo2">
+          <img src="images/logo.png" alt="FitFlex Logo" />
+          <p>fit<span>flex</span></p>
+        </a>
+        <a href="index.html" class="nav-link">home</a>
+        <a href="index.html#about" class="nav-link">about</a>
+        <a href="index.html#services" class="nav-link">services</a>
+        <a href="index.html#contact" class="nav-link">contact</a>
+        <!-- Fix: was 3 elements all with id="rec" (duplicate IDs) -->
+        <span class="nav-divider">|</span>
+        <a href="login.html" class="nav-link active">Login</a>
+        <a href="signup.html" class="btn nav-link">Sign Up</a>
+      </nav>
+      <div class="icons">
+        <div id="theme-toggle" class="fas fa-moon"></div>
+        <div id="search-form" class="fas fa-search"></div>
+        <div id="menu-bars" class="fas fa-bars"></div>
+      </div>
+      <div class="form-search">
+        <input type="search" id="search-input" placeholder="search here..." />
+      </div>
+    </header>
+
+    <section class="auth-section">
+      <div class="auth-container">
+        <div class="auth-form-side">
+          <form id="loginForm">
+            <h1>Login</h1>
+            <hr />
+            <p>Welcome back! Please sign in.</p>
+
+            <label for="loginEmail">Email</label>
+            <input type="email" id="loginEmail" name="email" placeholder="you@example.com" required />
+
+            <label for="loginPassword">Password</label>
+            <input type="password" id="loginPassword" name="password" placeholder="Your password" required />
+
+            <div id="loginError" class="error"></div>
+            <button type="submit" id="loginSubmit">Sign In</button>
+            <p>Don't have an account? <a href="signup.html">Sign Up</a></p>
+          </form>
+        </div>
+        <div class="auth-image-side">
+          <img src="images/about-img.jpg" alt="FitFlex gym" />
+        </div>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <i class="far fa-copyright"></i> Copyright
+      <span><a href="https://www.linkedin.com/" target="_blank">FitFlex</a></span>
+      | All rights reserved!
+    </footer>
+
+    <script src="js/darkMode.js"></script>
+    <script src="js/login.js"></script>
+  </body>
+</html>

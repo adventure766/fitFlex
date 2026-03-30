@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>FitFlex - Fitness Center</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css" />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" />
+    <!-- Fix: was /css/style.css (absolute path breaks on GitHub Pages) -->
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <!-- Header -->
+    <header class="header">
+      <a href="index.html" id="logo">
+        <img src="images/logo.png" alt="FitFlex Logo" />
+        <p>fit<span>flex</span></p>
+      </a>
+
+      <nav class="navbar">
+        <a href="index.html" id="logo2">
+          <img src="images/logo.png" alt="FitFlex Logo" />
+          <p>fit<span>flex</span></p>
+        </a>
+        <a href="#" class="nav-link active">home</a>
+        <a href="#about" class="nav-link">about</a>
+        <a href="#schedule" class="nav-link">services</a>
+        <a href="#contact" class="nav-link">contact</a>
+        <!-- Fix: was <a href="" id="rec">|</a> — empty href + id reuse -->
+        <span class="nav-divider">|</span>
+        <a href="login.html" id="login-btn" class="nav-link">Login</a>
+        <a href="signup.html" id="signup-btn" class="btn nav-link">Sign Up</a>
+      </nav>
+
+      <div class="icons">
+        <div id="theme-toggle" class="fas fa-moon"></div>
+        <div id="search-form" class="fas fa-search"></div>
+        <div id="menu-bars" class="fas fa-bars"></div>
+      </div>
+
+      <div class="form-search">
+        <input type="search" id="search-input" placeholder="search here..." />
+        <div id="search-results" class="search-results"></div>
+      </div>
+    </header>
+
+    <!-- Hero Section -->
+    <div class="background-image">
+      <div class="background-content">
+        <h2>Welcome to FitFlex</h2>
+        <p>The fitness facility for all your needs</p>
+        <a href="signup.html" id="get-started-btn" class="btn">Get Started</a>
+      </div>
+    </div>
+
+    <!-- About Section -->
+    <section class="about-us-main" id="about">
+      <h1>About Us</h1>
+      <div class="about">
+        <div class="row">
+          <div class="content">
+            <span>why choose us</span>
+            <h3>push your limits forward</h3>
+            <p>
+              FitFlex is a user-friendly web application designed to simplify
+              gym operations and enhance the experience for gym members and
+              staff. It simplifies class booking, member management, and
+              progress tracking, fostering a more organized and engaging fitness
+              community.
+            </p>
+            <ul>
+              <li><i class="far fa-check-square"></i> How to support your immune system</li>
+              <li><i class="far fa-check-square"></i> A guide to 31-day fitness &amp; workout challenges</li>
+              <li><i class="far fa-check-square"></i> Guide to ease your back in the gym</li>
+              <li><i class="far fa-check-square"></i> The mental health benefits of exercise</li>
+            </ul>
+            <a href="#" class="btn">read more</a>
+          </div>
+          <div class="image">
+            <img src="images/about-img.jpg" alt="About FitFlex" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Featured Classes Section -->
+    <section class="services-main" id="services">
+      <h1>Featured Classes</h1>
+      <div class="feature-slider">
+        <div class="wrapper">
+          <div class="box">
+            <div class="image">
+              <img src="images/01.jpg" alt="Beginner Class" />
+            </div>
+            <div class="content">
+              <div class="price">$39.99</div>
+              <h3>Beginner</h3>
+            </div>
+          </div>
+          <div class="box">
+            <div class="image">
+              <img src="images/02.jpg" alt="Intermediate Class" />
+            </div>
+            <div class="content">
+              <div class="price">$39.99</div>
+              <h3>Intermediate</h3>
+            </div>
+          </div>
+          <div class="box">
+            <div class="image">
+              <img src="images/03.jpg" alt="Advanced Class" />
+            </div>
+            <div class="content">
+              <div class="price">$39.99</div>
+              <h3>Advanced</h3>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Schedule Section -->
+    <section class="schedule" id="schedule">
+      <h1>Our Schedule</h1>
+      <div class="box-container">
+        <div class="box">
+          <div class="content">
+            <h3>Chest &amp; Abs</h3>
+            <p>At FitFlex, we focus on building a strong core with targeted exercises. The session will push you to your limits while ensuring proper technique.</p>
+          </div>
+          <div class="icons">
+            <span><i class="fas fa-clock"></i> 5:30pm</span>
+            <span><i class="fas fa-calendar"></i> January 1, 2025</span>
+          </div>
+          <!-- Fix: typo "Book form" → "Book from" -->
+          <a href="#" class="btn book-btn">Book from $15</a>
+        </div>
+        <div class="box">
+          <img src="images/05.jpg" alt="Chest and Abs workout" />
+        </div>
+
+        <div class="box">
+          <div class="content">
+            <h3>Arm</h3>
+            <p>Sculpt and tone your arms with FitFlex's specialized arm workout routine. This session is perfect for building upper body strength.</p>
+          </div>
+          <div class="icons">
+            <span><i class="fas fa-clock"></i> 5:30pm</span>
+            <span><i class="fas fa-calendar"></i> January 1, 2025</span>
+          </div>
+          <a href="#" class="btn book-btn">Book from $15</a>
+        </div>
+        <div class="box">
+          <img src="images/06.png" alt="Arm workout" />
+        </div>
+
+        <div class="box">
+          <img src="images/07.jpg" alt="Leg workout" />
+        </div>
+        <div class="box">
+          <div class="content">
+            <h3>Leg</h3>
+            <p>Don't skip leg day! At FitFlex, our leg workout is designed to build power, endurance, and definition in your lower body.</p>
+          </div>
+          <div class="icons">
+            <span><i class="fas fa-clock"></i> 5:30pm</span>
+            <span><i class="fas fa-calendar"></i> January 1, 2025</span>
+          </div>
+          <a href="#" class="btn book-btn">Book from $15</a>
+        </div>
+
+        <div class="box">
+          <img src="images/09.jpg" alt="Shoulder and Back workout" />
+        </div>
+        <div class="box">
+          <div class="content">
+            <h3>Shoulder &amp; Back</h3>
+            <p>Strengthen your shoulders and back with FitFlex's expert-led session. This workout helps build muscle in your upper body.</p>
+          </div>
+          <div class="icons">
+            <span><i class="fas fa-clock"></i> 5:30pm</span>
+            <span><i class="fas fa-calendar"></i> January 1, 2025</span>
+          </div>
+          <a href="#" class="btn book-btn">Book from $15</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Booking Modal -->
+    <div id="modal-container" class="modal-container">
+      <div id="booking-modal" class="modal">
+        <div class="modal-content">
+          <span class="close-modal">&times;</span>
+          <h2>Book a Class</h2>
+          <form id="booking-form" class="modal-form" novalidate>
+            <div class="form-group">
+              <input type="text" id="booking-name" placeholder="Full Name" required />
+              <span class="error-message"></span>
+            </div>
+            <div class="form-group">
+              <input type="email" id="booking-email" placeholder="Email" required />
+              <span class="error-message"></span>
+            </div>
+            <div class="form-group">
+              <select id="booking-class" required>
+                <option value="">Select Class</option>
+                <option value="chest">Chest &amp; Abs</option>
+                <option value="arm">Arm Workout</option>
+                <option value="leg">Leg Day</option>
+                <option value="shoulder">Shoulder &amp; Back</option>
+              </select>
+              <span class="error-message"></span>
+            </div>
+            <div class="form-group">
+              <input type="date" id="booking-date" required />
+              <span class="error-message"></span>
+            </div>
+            <button type="submit" class="btn">Book Now</button>
+          </form>
+        </div>
+      </div>
+    </div>
+
+    <!-- Contact Section -->
+    <section class="main-contact" id="contact">
+      <div class="main-inner-contact">
+        <div class="inner-contact">
+          <div class="contact-content">
+            <h2><span>Contact Us</span></h2>
+            <form id="contact-form">
+              <input type="email" id="contact-email" placeholder="Enter Email" required />
+              <input type="text" id="contact-name" placeholder="Enter Name" required />
+              <textarea id="contact-message" cols="30" rows="6" placeholder="Your message" required></textarea>
+              <input type="submit" class="btn" value="Send Message" />
+            </form>
+          </div>
+        </div>
+        <div class="inner-contact">
+          <div class="contact-im">
+            <img src="images/10.jpeg" alt="Contact FitFlex" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <i class="far fa-copyright"></i> Copyright
+      <span><a href="https://www.linkedin.com/" target="_blank">FitFlex</a></span>
+      | All rights reserved!
+    </footer>
+
+    <!-- Toast Notification -->
+    <div id="toast" class="toast"></div>
+
+    <!-- Fix: script.js uses ES module imports so must be type="module";
+         darkMode.js is standalone so stays as regular script -->
+    <script src="js/darkMode.js"></script>
+    <script src="js/script.js"></script>
+  </body>
+</html>

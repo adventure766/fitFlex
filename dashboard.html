@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>FitFlex - Dashboard</title>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css" />
+    <link rel="stylesheet" href="css/main.css" />
+  </head>
+  <body>
+    <div class="dashboard">
+
+      <!-- Sidebar overlay (mobile) -->
+      <div class="sidebar-overlay" id="sidebar-overlay"></div>
+
+      <!-- Sidebar -->
+      <aside class="sidebar" id="sidebar">
+        <a href="index.html" class="sidebar-logo">
+          <img src="images/logo.png" alt="FitFlex Logo" />
+          <span>Fit<em>flex</em></span>
+        </a>
+
+        <nav>
+          <p class="menu-label">Main Menu</p>
+          <ul class="menu">
+            <li class="active" data-panel="panel-overview">
+              <i class="fa-solid fa-chart-line"></i>
+              <span>Overview</span>
+            </li>
+            <li data-panel="panel-schedule">
+              <i class="fa-solid fa-calendar-days"></i>
+              <span>Schedule</span>
+            </li>
+            <li data-panel="panel-bookings">
+              <i class="fa-solid fa-ticket"></i>
+              <span>My Bookings</span>
+            </li>
+            <li data-panel="panel-settings">
+              <i class="fa-solid fa-gear"></i>
+              <span>Settings</span>
+            </li>
+          </ul>
+        </nav>
+
+        <button class="logout-btn" id="logout-btn">
+          <i class="fa-solid fa-right-from-bracket"></i>
+          <span>Logout</span>
+        </button>
+      </aside>
+
+      <!-- Main Content -->
+      <main class="content">
+
+        <!-- Top Bar -->
+        <header class="dash-topbar">
+          <button class="sidebar-toggle" id="sidebar-toggle" aria-label="Toggle sidebar">
+            <i class="fa-solid fa-bars"></i>
+          </button>
+          <h1 class="page-title">Overview</h1>
+          <div class="topbar-right">
+            <button id="theme-toggle" class="theme-btn" title="Toggle dark mode">
+              <i class="fa-solid fa-moon"></i>
+            </button>
+            <div class="user-avatar">
+              <div class="avatar-circle">
+                <i class="fa-solid fa-user"></i>
+              </div>
+              <span id="user-greeting">Hello, User</span>
+            </div>
+          </div>
+        </header>
+
+        <!-- ── Panel: Overview ── -->
+        <section class="panel active" id="panel-overview">
+
+          <div class="cards">
+            <div class="card card--orange">
+              <div class="card-icon"><i class="fa-solid fa-users"></i></div>
+              <div class="card-info">
+                <p class="card-value" id="stat-members">—</p>
+                <p class="card-label">Registered Members</p>
+              </div>
+            </div>
+            <div class="card card--blue">
+              <div class="card-icon"><i class="fa-solid fa-ticket"></i></div>
+              <div class="card-info">
+                <p class="card-value" id="stat-bookings">—</p>
+                <p class="card-label">Total Bookings</p>
+              </div>
+            </div>
+            <div class="card card--green">
+              <div class="card-icon"><i class="fa-solid fa-eye"></i></div>
+              <div class="card-info">
+                <p class="card-value" id="stat-visits">—</p>
+                <p class="card-label">Dashboard Visits</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="section-card">
+            <div class="section-card-header">
+              <h2>Recent Bookings</h2>
+              <span class="section-badge">Live</span>
+            </div>
+            <div class="table-wrap">
+              <table>
+                <thead>
+                  <tr>
+                    <th>Class</th>
+                    <th>Member</th>
+                    <th>Date</th>
+                    <th>Status</th>
+                  </tr>
+                </thead>
+                <tbody id="activities-body">
+                  <tr>
+                    <td colspan="4" class="empty-row">No bookings yet. <a href="index.html#schedule">Book a class</a></td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+
+        </section>
+
+        <!-- ── Panel: Schedule ── -->
+        <section class="panel" id="panel-schedule">
+          <div class="section-card">
+            <div class="section-card-header">
+              <h2>Weekly Class Schedule</h2>
+            </div>
+            <div class="schedule-grid">
+              <div class="schedule-item">
+                <div class="schedule-time"><i class="fa-solid fa-clock"></i> 5:30 PM</div>
+                <div class="schedule-details">
+                  <h3>Chest &amp; Abs</h3>
+                  <p>Core strength &amp; conditioning · Mon / Wed / Fri</p>
+                </div>
+                <span class="badge badge--green">Available</span>
+              </div>
+              <div class="schedule-item">
+                <div class="schedule-time"><i class="fa-solid fa-clock"></i> 6:30 PM</div>
+                <div class="schedule-details">
+                  <h3>Arm Workout</h3>
+                  <p>Upper body sculpting · Tue / Thu</p>
+                </div>
+                <span class="badge badge--yellow">2 spots left</span>
+              </div>
+              <div class="schedule-item">
+                <div class="schedule-time"><i class="fa-solid fa-clock"></i> 7:00 PM</div>
+                <div class="schedule-details">
+                  <h3>Leg Day</h3>
+                  <p>Lower body power &amp; endurance · Mon / Thu</p>
+                </div>
+                <span class="badge badge--green">Available</span>
+              </div>
+              <div class="schedule-item">
+                <div class="schedule-time"><i class="fa-solid fa-clock"></i> 8:00 PM</div>
+                <div class="schedule-details">
+                  <h3>Shoulder &amp; Back</h3>
+                  <p>Upper body strength · Wed / Sat</p>
+                </div>
+                <span class="badge badge--red">Full</span>
+              </div>
+              <div class="schedule-item">
+                <div class="schedule-time"><i class="fa-solid fa-clock"></i> 9:00 AM</div>
+                <div class="schedule-details">
+                  <h3>Beginner Yoga</h3>
+                  <p>Flexibility &amp; mindfulness · Sat / Sun</p>
+                </div>
+                <span class="badge badge--green">Available</span>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- ── Panel: My Bookings ── -->
+        <section class="panel" id="panel-bookings">
+          <div class="section-card">
+            <div class="section-card-header">
+              <h2>My Bookings</h2>
+            </div>
+            <div class="table-wrap">
+              <table>
+                <thead>
+                  <tr>
+                    <th>Class</th>
+                    <th>Name</th>
+                    <th>Email</th>
+                    <th>Date</th>
+                    <th>Action</th>
+                  </tr>
+                </thead>
+                <tbody id="my-bookings-body">
+                  <tr>
+                    <td colspan="5" class="empty-row">No bookings yet. <a href="index.html#schedule">Book a class</a></td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </section>
+
+        <!-- ── Panel: Settings ── -->
+        <section class="panel" id="panel-settings">
+          <div class="settings-layout">
+            <div class="section-card">
+              <div class="section-card-header">
+                <h2>Profile Settings</h2>
+              </div>
+              <form class="settings-form" id="settings-form">
+                <div class="settings-group">
+                  <label for="settings-name">Display Name</label>
+                  <input type="text" id="settings-name" placeholder="Your name" autocomplete="name" />
+                </div>
+                <div class="settings-group">
+                  <label for="settings-email">Email Address</label>
+                  <input type="email" id="settings-email" placeholder="you@example.com" autocomplete="email" />
+                </div>
+                <div class="settings-group">
+                  <label for="settings-password">New Password <span class="label-hint">(leave blank to keep current)</span></label>
+                  <input type="password" id="settings-password" placeholder="Min. 6 characters" autocomplete="new-password" />
+                </div>
+                <div class="settings-group settings-toggle-row">
+                  <div>
+                    <label>Dark Mode</label>
+                    <p class="label-hint">Switch between light and dark theme</p>
+                  </div>
+                  <label class="toggle-switch">
+                    <input type="checkbox" id="settings-dark-toggle" />
+                    <span class="toggle-slider"></span>
+                  </label>
+                </div>
+                <div class="settings-actions">
+                  <button type="submit" class="save-btn">
+                    <i class="fa-solid fa-floppy-disk"></i> Save Changes
+                  </button>
+                </div>
+              </form>
+            </div>
+
+            <div class="section-card info-card">
+              <div class="section-card-header">
+                <h2>Account Info</h2>
+              </div>
+              <div class="account-info">
+                <div class="info-row">
+                  <span class="info-label"><i class="fa-solid fa-user"></i> Name</span>
+                  <span class="info-value" id="info-name">—</span>
+                </div>
+                <div class="info-row">
+                  <span class="info-label"><i class="fa-solid fa-envelope"></i> Email</span>
+                  <span class="info-value" id="info-email">—</span>
+                </div>
+                <div class="info-row">
+                  <span class="info-label"><i class="fa-solid fa-calendar-check"></i> Member Since</span>
+                  <span class="info-value" id="info-joined">—</span>
+                </div>
+                <div class="info-row">
+                  <span class="info-label"><i class="fa-solid fa-ticket"></i> Total Bookings</span>
+                  <span class="info-value" id="info-bookings">—</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <footer class="dash-footer">
+          <p>&copy; 2025 FitFlex. All rights reserved.</p>
+        </footer>
+
+      </main>
+    </div>
+
+    <script src="js/darkMode.js"></script>
+    <script src="js/dashboard.js"></script>
+  </body>
+</html>

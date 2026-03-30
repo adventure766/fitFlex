@@ -1,0 +1,342 @@
+// Variables
+$primary-color: #FF9C6A;
+$secondary-color: #FFFFFF;
+$text-color: #333;
+$border-radius: 8px;
+$box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+
+// Global Styles
+body {
+    font-family: 'Poppins', sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f4f4;
+    color: $text-color;
+}
+
+.booking-container {
+    max-width: 1100px;
+    min-height: 300px;
+    margin: 90px auto;
+    padding: 10px;
+    background: $secondary-color;
+    box-shadow: $box-shadow;
+    border-radius: $border-radius;
+
+    // Flex Container for Calendar and Description
+    .flex-container {
+        display: flex;
+        justify-content: space-between;
+        gap: 10px;
+        align-items: flex-start;
+
+        // Description Section
+        .description {
+            flex: 1;
+            max-width: 45%;
+            
+            margin: auto;
+
+            .booking-header {
+                
+
+                h1 {
+                    font-size: 28px;
+                    color: $primary-color;
+                  
+                    
+                }
+
+                h2 {
+                    font-size: 20px;
+                  
+                    
+                }
+
+                p {
+                    font-size: 16px;
+                    color: #666;
+                  
+                }
+            }
+
+            p {
+                font-size: 18px;
+                line-height: 1.5;
+                margin-bottom: 20px;
+                font-weight: 400px;
+                color: #374151;
+                font-family: Inter;
+            }
+
+            .cookie-settings {
+                font-size: 16.96px;
+                color:#FF9C6A ;
+                float: left;
+                font-weight: 400;
+                          
+            }
+        }
+
+        // Calendar Section
+        .calendar {
+            flex: 1;
+            max-width: 45%;
+            padding: 12px;
+
+            .date {
+                display: flex;
+                padding: 5px;
+                justify-content: space-between;
+                align-items: center;
+
+                h3 {
+                    font-family: Inter;
+                    line-height: 14px;
+                    font-weight: 700;
+                    font-size: 22px;                    ;
+                    color: black;
+                }
+
+                h5 {
+                    padding: 1px;
+                    background-color: #FF9C6A;
+                    color: black;
+                }
+            }
+
+            // Combined container for month and grid
+            .calendar-container {
+                box-shadow: $box-shadow;
+                border-radius: $border-radius;
+                padding: 3px;
+                background: $secondary-color;
+
+                .calendar-month {
+                    display: flex;
+                    justify-content: space-between;
+                    align-items: center;
+
+                    h6{
+                    font-size: 17px;
+                    font-weight: 700;
+                    text-align: center;
+                    line-height: 1.6;
+                    font-family: Inter;
+                    color: $text-color;
+                    }
+                     i{
+                       
+                        margin:  auto 20px;
+                        font-size: 15px;
+                     }
+
+
+                   
+                }
+                .zone {
+                    margin-top: 20px; 
+                    padding: 5px;
+                   
+                   
+                    h5 {
+                        font-weight: 400;
+                        font-family:  'Poppins', sans-serif;
+                        font-size: 19px;
+                        
+                        color: #1F2937;
+                        margin: 5px 0; 
+                    }
+                
+                    p {
+                        font-family: 'Poppins', sans-serif;
+                        font-size: 13px;
+                        color: #1F2937;
+                     
+                    }
+                
+                    i {
+                        font-size: 14px; 
+                        color: #4B5563; 
+                    }
+                }
+
+                .calendar-grid {
+                    display: grid;
+                    grid-template-columns: repeat(7, 1fr);
+                    gap: 5px;
+
+                    .calendar-header {
+                        font-weight: inter;
+                        font-weight: 400;
+                        font-size: 21.59px;
+                        color: #9CA3AF;
+                      
+
+                       
+                        padding: 8px;
+                        
+                        text-align: center;
+                    }
+
+                    .calendar-day {
+                        padding: 4px;
+                        font-size: Inter;
+                        line-height: 1.4;
+                       
+                        text-align: center;
+                        cursor: pointer;
+                        transition: background 0.3s ease, color 0.3s ease;
+
+                        &.highlighted {
+                            background-color: #FF9C6A;
+                            color: $text-color;
+                            border: 1px solid $primary-color;
+                            font-weight: bold;
+                            border-radius: 20px;
+                            padding: 2px;
+                        }
+
+                        &:hover {
+                            background: $primary-color;
+                            color: $secondary-color;
+                        }
+                    }
+
+                    .empty {
+                        visibility: hidden;
+                    }
+                }
+            }
+        }
+    }
+}
+
+// Responsive Design
+@media (max-width: 768px) {
+    .booking-container {
+        margin: 20px auto;
+        padding: 15px;
+
+        .flex-container {
+            flex-direction: column;
+            gap: 20px;
+
+            .description {
+                max-width: 100%;
+                text-align: center;
+
+                .booking-header {
+                    h1 {
+                        font-size: 24px;
+                    }
+
+                    h2 {
+                        font-size: 18px;
+                    }
+
+                    p {
+                        font-size: 14px;
+                    }
+                }
+
+                p {
+                    font-size: 14px;
+                }
+
+                .cookie-settings {
+                    font-size: 12px;
+                }
+            }
+
+            .calendar {
+                max-width: 100%;
+
+                h3 {
+                    font-size: 18px;
+                }
+
+                .calendar-container {
+                    .calendar-grid {
+                        gap: 6px;
+
+                        .calendar-header, .calendar-day {
+                            padding: 8px;
+                            font-size: 14px;
+                        }
+                    }
+                }
+            }
+        }
+    }
+}
+
+@media (max-width: 480px) {
+    .booking-container {
+        margin: 10px auto;
+        padding: 10px; /* Increased padding for better spacing */
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+
+        .flex-container {
+            display: flex;
+                flex-direction: column;
+                gap: 10px;
+                width: 100%;
+            .description {
+                display: grid;
+                 grid-template-columns: 2fr; /* Single column for better responsiveness */
+                gap: 10px;
+                text-align: center;
+                
+                .booking-header {
+                    display: flex;
+                   flex-direction: column;
+                   align-items: center;
+                    h1 {
+                        font-size: 22px;
+                        font-weight: 700;
+                    }
+
+                    h2 {
+                        font-size: 16px;
+                    }
+
+                    p {
+                        font-size: 12px;
+                    }
+                }
+
+                p {
+                    font-size: 12px;
+                }
+
+                .cookie-settings {
+                    font-size: 10px;
+                    text-align: center;
+                }
+            }
+
+            .calendar {
+                margin: 10px auto;
+                padding: 10px;
+
+                h3 {
+                    font-size: 16px;
+                }
+
+                .calendar-container {
+                    .calendar-grid {
+                        gap: 4px;
+
+                        .calendar-header, .calendar-day {
+                            padding: 6px;
+                            font-size: 12px;
+                        }
+                    }
+                }
+            }
+        }
+    }
+}
